@@ -3,6 +3,11 @@
 ## Run it
 Unzip, open the folder in VS Code, then double-click index.html.
 
+## Live link
+https://lykasuan-spec.github.io/unravelling-the-self/
+
+The page works on phones and computers. Share the live link; no login or local server is needed.
+
 ## The files
 - index.html (Home), one page per topic, about.html, references.html: words and pictures (HTML)
 - css/style.css: colors, sizes and layout (CSS)
