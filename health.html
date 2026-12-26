@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>❤️ Taking Care of Health | Unravelling the Self</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="health">
+
+<!-- TOP MENU: click to see all sections -->
+<header id="top">
+  <h2>Unravelling the Self</h2>
+  <details class="menu">
+    <summary>☰ Menu</summary>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="physical.html">🧍 Physical Self</a>
+      <a href="sexual.html">🤝 Sexual Self</a>
+      <a href="material.html">💻 Material Self</a>
+      <a href="spiritual.html">🧘 Spiritual Self</a>
+      <a href="political.html">🗳️ Political Self</a>
+      <a href="digital.html">📱 Digital Self</a>
+      <a href="health.html" class="active">❤️ Taking Care of Health</a>
+      <a href="about.html">👥 About us</a>
+      <a href="references.html">📚 References and AI</a>
+    </nav>
+  </details>
+</header>
+
+<section id="health" class="health">
+  <img class="banner" src="images/photos/health.jpg" onerror="this.src='images/health.svg'" alt="Illustration for the health section: ❤️ 😌 💤">
+  <h1>❤️ Taking care of one’s health</h1>
+  <p>Taking care of health means looking after physical, emotional and mental well-being. Exams, deadlines and personal challenges bring stress, and healthy coping helps us stay balanced.</p>
+  <p>Stress is our physical, mental and emotional response to demands. A stressor is the cause, such as a deadline or a bug the night before a demo.</p>
+  <ul class="grid">
+    <li><span class="ico">⚖️</span><b>Appraisal.</b> Primary: is this a threat? Secondary: what can I do about it?</li>
+    <li><span class="ico">⚡</span><b>Eustress and distress.</b> Eustress motivates. Distress overwhelms and lowers performance.</li>
+    <li><span class="ico">⏱️</span><b>Acute.</b> Short-term, like one exam.</li>
+    <li><span class="ico">🔁</span><b>Episodic acute.</b> Repeated bursts, like constant cramming.</li>
+    <li><span class="ico">⏳</span><b>Chronic.</b> Long-lasting pressure that can harm health.</li>
+    <li><span class="ico">📈</span><b>GAS.</b> Alarm (fight or flight), resistance (the body keeps coping), exhaustion (energy runs low).</li>
+    <li><span class="ico">🧰</span><b>Coping.</b> Problem-focused changes the situation. Emotion-focused calms your feelings.</li>
+    <li><span class="ico">💚</span><b>Self-compassion.</b> Self-kindness, mindfulness and remembering that others struggle too.</li>
+  </ul>
+  <p class="pro"><b>For a future IT pro:</b> Debug your stress: name the stressor, pick one small step, rest, and ask for help. If stress feels too heavy, talk to a guidance counselor or health professional.</p>
+  <h3>General Adaptation Syndrome</h3>
+  <img class="chart" src="images/gas.svg" alt="GAS curve showing alarm, resistance and exhaustion">
+  <h3>Coping strategy cards</h3>
+  <p>Tap a card to open it.</p>
+  <div class="grid">
+    <details>
+      <summary>Plan</summary>
+      <p>Split the project into small tasks.</p>
+    </details>
+    <details>
+      <summary>Breathe</summary>
+      <p>Pause and take slow breaths.</p>
+    </details>
+    <details>
+      <summary>Talk</summary>
+      <p>Tell someone you trust.</p>
+    </details>
+    <details>
+      <summary>Rest</summary>
+      <p>Sleep and take screen breaks.</p>
+    </details>
+  </div>
+  <h3>Stress awareness quiz</h3>
+  <div class="box">
+    <p><b>A deadline is a</b></p>
+    <label><input type="radio" name="stress1"> stressor <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="stress1"> coping method <span class="wrong">✗ Try again</span></label>
+    <p><b>“What can I do?” is</b></p>
+    <label><input type="radio" name="stress2"> primary appraisal <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="stress2"> secondary appraisal <span class="right">✓ Correct</span></label>
+    <p><b>The last stage of GAS is</b></p>
+    <label><input type="radio" name="stress3"> alarm <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="stress3"> resistance <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="stress3"> exhaustion <span class="right">✓ Correct</span></label>
+  </div>
+  <h3>Self-care checklist</h3>
+  <div class="box check">
+    <label><input type="checkbox" onchange="countHabits()"> <span>Getting enough sleep</span></label>
+    <label><input type="checkbox" onchange="countHabits()"> <span>Drinking enough water</span></label>
+    <label><input type="checkbox" onchange="countHabits()"> <span>Taking breaks from screens</span></label>
+    <label><input type="checkbox" onchange="countHabits()"> <span>Exercising regularly</span></label>
+    <label><input type="checkbox" onchange="countHabits()"> <span>Managing my study schedule</span></label>
+    <label><input type="checkbox" onchange="countHabits()"> <span>Spending time with family and friends</span></label>
+    <p id="habits">0/6 healthy habits selected. This is a reflection activity, not a medical assessment.</p>
+  </div>
+  <h3>Wellness tracker</h3>
+  <div class="box ">
+    <label>Hours of sleep <input type="number" min="0" id="sleep"></label>
+    <label>Glasses of water <input type="number" min="0" id="water"></label>
+    <button onclick="checkWellness()">Check</button>
+    <p id="wellness"></p>
+  </div>
+  <h3>Student situations</h3>
+  <table>
+    <tr><th>Situation</th><th>Possible solution</th></tr>
+    <tr><td>Too many assignments</td><td>Make a schedule</td></tr>
+    <tr><td>Difficult programming activity</td><td>Ask classmates or teachers for help</td></tr>
+    <tr><td>Exam stress</td><td>Review ahead of time</td></tr>
+    <tr><td>Long hours on a computer</td><td>Take regular breaks</td></tr>
+    <tr><td>Lack of sleep</td><td>Keep a consistent sleep schedule</td></tr>
+  </table>
+  <h3>Stress in student life</h3>
+  <table>
+    <tr><th>Kind</th><th>Example</th></tr>
+    <tr><td>Eustress</td><td>Feeling motivated before a programming contest</td></tr>
+    <tr><td>Distress</td><td>Feeling overwhelmed by many deadlines</td></tr>
+    <tr><td>Acute stress</td><td>Feeling nervous before an exam</td></tr>
+    <tr><td>Episodic acute stress</td><td>Facing stressful situations again and again</td></tr>
+    <tr><td>Chronic stress</td><td>Stress that lasts a long time</td></tr>
+  </table>
+  <h3>Reflection</h3>
+  <p class="reflection">I learned that self-care matters, especially under academic pressure. Managing time, resting and asking for support help me be a healthier student.</p>
+  <p class="takeaway">Key takeaway: Your health matters. Take breaks, manage stress and care for your well-being.</p>
+
+
+  <!-- PREVIOUS AND NEXT -->
+<div class="pager">
+<a class="btn" href="digital.html">← Previous: 📱 Digital Self</a>
+<a class="btn" href="index.html"> 🏠 Home →</a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p><marquee>© 2026 BSIT 1C Eastern Visayas State University (EVSU)</marquee></p>
+<a href="index.html">Home</a> 
+<a href="about.html">About us</a> 
+<a href="references.html">References</a>
+</footer>
+
+<a class="btn totop" href="#top">↑ Top</a>
+<script src="js/script.js"></script>
+</body>
+</html>

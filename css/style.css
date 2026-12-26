@@ -1,0 +1,102 @@
+/* THEME: maroon #800000, yellow-orange #ffae42, white */
+
+/* 1. WHOLE PAGE */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Trebuchet MS", Arial, sans-serif; line-height: 1.6; color: #2b1212; background-color: white; overflow-wrap: break-word; }
+h1, h3, section h2 { color: #800000; }
+
+/* 2. MENU AND FOOTER */
+header, footer { background: #800000; color: white; text-align: center; padding: 14px; border-bottom: 8px solid #ffae42; }
+header a, footer a { color: white; display: inline-block; margin: 4px 8px; }
+.menu summary { display: inline-block; background: #ffae42; color: #4a0000; font-weight: bold; padding: 8px 24px; border-radius: 8px; min-height: 44px; }
+.menu nav { display: flex; flex-direction: column; align-items: center; margin-top: 10px; }
+.menu nav a { width: 100%; max-width: 320px; padding: 6px; border-radius: 8px; }
+.menu nav a:hover, .menu nav .active { background: #ffae42; color: #4a0000; }
+
+/* 3. SECTIONS AND PICTURES */
+section { width: 92%; max-width: 1000px; margin: 30px auto; padding: 20px; background-color: white; border-top: 10px solid #800000; border-bottom: 10px solid #ffae42; border-radius: 20px; }
+.hero { background: #800000; color: white; text-align: center; padding: 30px 5%; }
+.hero h1 { color: #ffae42; }
+img { max-width: 100%; height: auto; border-radius: 16px; }
+.banner { display: block; width: 100%; max-width: 900px; height: 300px; object-fit: cover; margin: 14px auto; }
+.chart { display: block; width: 100%; max-width: 700px; margin: 14px auto; }
+
+/* 4. CARDS, BUTTONS AND QUIZZES */
+.grid { display: flex; flex-wrap: wrap; gap: 14px; padding: 0; list-style: none; }
+.grid > *, .box { background: white; padding: 16px; border: 2px solid #ffae42; border-radius: 12px; }
+.grid > * { flex: 1 1 220px; }
+.grid > .tile { background: #800000; color: white; text-align: center; text-decoration: none; font-size: 1.2rem; font-weight: bold; }
+.grid > .tile:nth-child(even) { background: #ffae42; color: #4a0000; }
+.ico { display: block; font-size: 2.2rem; }
+.member { text-align: center; }
+.member img { width: 130px; height: 130px; object-fit: cover; }
+.pro { border: 2px dashed #800000; background: #fff6e5; padding: 12px; }
+button, .btn { display: inline-block; background: #ffae42; color: #4a0000; font-weight: bold; text-decoration: none; border: 0; border-radius: 8px; padding: 10px 18px; cursor: pointer; }
+button:hover, .btn:hover { background: #800000; color: white; }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 24px; }
+.totop { position: fixed; right: 12px; bottom: 12px; }
+summary { cursor: pointer; font-weight: bold; }
+label { display: block; padding: 4px; }
+input[type="number"] { display: block; width: 100%; padding: 8px; }
+.right, .wrong { display: none; font-weight: bold; }
+input:checked ~ .right { display: inline; color: green; }
+input:checked ~ .wrong { display: inline; color: #b00020; }
+.values input:checked + span { background: #800000; color: white; padding: 2px 10px; border-radius: 8px; }
+.check input:checked + span { text-decoration: line-through; }
+
+/* 5. BACKGROUNDS: a photo with a see-through white layer, the size of the screen */
+body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background-position: center; background-size: cover; }
+body.index::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/home.jpg"), url("../images/home.svg"); }
+body.physical::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/physical.jpg"), url("../images/physical.svg"); }
+body.sexual::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/sexual.jpg"), url("../images/sexual.svg"); }
+body.material::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/material.jpg"), url("../images/material.svg"); }
+body.spiritual::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/spiritual.jpg"), url("../images/spiritual.svg"); }
+body.political::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/political.jpg"), url("../images/political.svg"); }
+body.digital::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/digital.jpg"), url("../images/digital.svg"); }
+body.health::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/health.jpg"), url("../images/health.svg"); }
+body.about::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/about.jpg"), url("../images/home.svg"); }
+body.references::before { background-image: linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)), url("../images/photos/references.jpg"), url("../images/home.svg"); }
+section.shortcuts { background-image: url("../images/bg-shortcuts.svg"); }
+section.physical { background-image: url("../images/bg-physical.svg"); }
+section.sexual { background-image: url("../images/bg-sexual.svg"); }
+section.material { background-image: url("../images/bg-material.svg"); }
+section.spiritual { background-image: url("../images/bg-spiritual.svg"); }
+section.political { background-image: url("../images/bg-political.svg"); }
+section.digital { background-image: url("../images/bg-digital.svg"); }
+section.health { background-image: url("../images/bg-health.svg"); }
+section.about { background-image: url("../images/bg-about.svg"); }
+section.references { background-image: url("../images/bg-references.svg"); }
+section.ai { background-image: url("../images/bg-ai.svg"); }
+
+/* 6. TABLES, REFLECTION AND TAKEAWAY */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ffae42; padding: 8px; text-align: left; }
+th { background: #800000; color: white; }
+.reflection { background: white; border-left: 6px solid #800000; padding: 10px 14px; }
+.takeaway { background: #ffae42; color: #4a0000; font-weight: bold; text-align: center; padding: 12px; border-radius: 10px; }
+
+/* 7. PHONE AND SMALL-SCREEN LAYOUT */
+@media (max-width: 600px) {
+  header, footer { padding: 10px 12px; }
+  header h2 { margin: 8px 0; font-size: 1.25rem; }
+  .menu nav { margin-top: 8px; }
+  .menu nav a { min-height: 44px; padding: 10px; }
+  section { width: calc(100% - 24px); margin: 16px auto; padding: 16px; border-width: 6px; border-radius: 14px; }
+  .hero { padding: 24px 16px; }
+  .hero h1 { font-size: 2rem; }
+  .banner { height: clamp(180px, 55vw, 300px); margin: 10px auto; }
+  .grid { gap: 10px; }
+  .grid > * { flex-basis: 100%; }
+  .grid > .tile { min-height: 48px; display: flex; align-items: center; justify-content: center; }
+  .member img { width: 120px; height: 120px; }
+  .pager { flex-direction: column; }
+  .pager .btn { width: 100%; text-align: center; }
+  button, .btn { min-height: 44px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  .totop { right: 8px; bottom: 8px; padding: 8px 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

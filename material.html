@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>💻 Material Self | Unravelling the Self</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="material">
+
+<!-- TOP MENU: click to see all sections -->
+<header id="top">
+  <h2>Unravelling the Self</h2>
+  <details class="menu">
+    <summary>☰ Menu</summary>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="physical.html">🧍 Physical Self</a>
+      <a href="sexual.html">🤝 Sexual Self</a>
+      <a href="material.html" class="active">💻 Material Self</a>
+      <a href="spiritual.html">🧘 Spiritual Self</a>
+      <a href="political.html">🗳️ Political Self</a>
+      <a href="digital.html">📱 Digital Self</a>
+      <a href="health.html">❤️ Taking Care of Health</a>
+      <a href="about.html">👥 About us</a>
+      <a href="references.html">📚 References and AI</a>
+    </nav>
+  </details>
+</header>
+
+<section id="material" class="material">
+  <img class="banner" src="images/photos/material.jpg" onerror="this.src='images/material.svg'" alt="Illustration for the material section: 💻 👛 🏠">
+  <h1>💻 Material and economic self</h1>
+  <p>The material or economic self is how possessions, money and lifestyle contribute to identity. Self-worth should not depend on things, and being financially responsible matters more than owning expensive items.</p>
+  <p>William James described the material self as our body, clothes, family and home. Possessions can express who we are, but they do not measure our worth.</p>
+  <ul class="grid">
+    <li><span class="ico">🛒</span><b>Needs and wants.</b> Needs keep us living and studying. Wants add comfort or status.</li>
+    <li><span class="ico">📺</span><b>Consumerism.</b> Ads and trends link brands to identity.</li>
+    <li><span class="ico">💰</span><b>Economic background.</b> It shapes opportunities, not a person’s value.</li>
+    <li><span class="ico">🎁</span><b>Meaningful things.</b> A hand-me-down laptop can carry more meaning than a new one.</li>
+  </ul>
+  <p class="pro"><b>For a future IT pro:</b> You do not need the newest gadget to be a good programmer. Budget for what helps you learn.</p>
+  <h3>Need or want?</h3>
+  <div class="box">
+    <p><b>Food for everyday meals</b></p>
+    <label><input type="radio" name="need1"> Need <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="need1"> Want <span class="wrong">✗ Try again</span></label>
+    <p><b>A new luxury gaming console</b></p>
+    <label><input type="radio" name="need2"> Need <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="need2"> Want <span class="right">✓ Correct</span></label>
+    <p><b>Laptop for programming classes</b></p>
+    <label><input type="radio" name="need3"> Need <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="need3"> Want <span class="wrong">✗ Try again</span></label>
+    <p><b>Expensive branded shoes when you already have usable shoes</b></p>
+    <label><input type="radio" name="need4"> Need <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="need4"> Want <span class="right">✓ Correct</span></label>
+  </div>
+  <h3>Student budget calculator</h3>
+  <div class="box ">
+    <label>Weekly allowance (₱) <input type="number" min="0" id="allowance"></label>
+    <label>Food <input type="number" min="0" id="food"></label>
+    <label>Transport <input type="number" min="0" id="fare"></label>
+    <label>School and load <input type="number" min="0" id="school"></label>
+    <label>Wants <input type="number" min="0" id="wants"></label>
+    <button onclick="computeBudget()">Compute</button>
+    <p id="result"></p>
+  </div>
+  <h3>Real-life examples</h3>
+  <ul>
+    <li>A student saves money for a school laptop.</li>
+    <li>Someone chooses affordable clothes over expensive brands.</li>
+    <li>A student puts school supplies before extra shopping.</li>
+    <li>A person makes a weekly budget for their allowance.</li>
+  </ul>
+  <h3>Reflection</h3>
+  <p class="reflection">I learned that money should be managed wisely. Not everything we want is something we need, and saving helps us reach our goals.</p>
+  <p class="takeaway">Key takeaway: Be a smart consumer. Value what you have.</p>
+
+
+  <!-- PREVIOUS AND NEXT -->
+  <div class="pager">
+    <a class="btn" href="sexual.html">← Previous: 🤝 Sexual Self</a>
+    <a class="btn" href="spiritual.html">Next: 🧘 Spiritual Self →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p><marquee>© 2026 BSIT 1C Eastern Visayas State University (EVSU)</marquee></p>
+<a href="index.html">Home</a> 
+<a href="about.html">About us</a> 
+<a href="references.html">References</a>
+</footer>
+
+<a class="btn totop" href="#top">↑ Top</a>
+<script src="js/script.js"></script>
+</body>
+</html>

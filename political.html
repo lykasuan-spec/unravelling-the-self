@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🗳️ Political Self | Unravelling the Self</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="political">
+
+<!-- TOP MENU: click to see all sections -->
+<header id="top">
+  <h2>Unravelling the Self</h2>
+  <details class="menu">
+    <summary>☰ Menu</summary>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="physical.html">🧍 Physical Self</a>
+      <a href="sexual.html">🤝 Sexual Self</a>
+      <a href="material.html">💻 Material Self</a>
+      <a href="spiritual.html">🧘 Spiritual Self</a>
+      <a href="political.html" class="active">🗳️ Political Self</a>
+      <a href="digital.html">📱 Digital Self</a>
+      <a href="health.html">❤️ Taking Care of Health</a>
+      <a href="about.html">👥 About us</a>
+      <a href="references.html">📚 References and AI</a>
+    </nav>
+  </details>
+</header>
+
+<section id="political" class="political">
+  <img class="banner" src="images/photos/political.jpg" onerror="this.src='images/political.svg'" alt="Illustration for the political section: 🗳️ ⚖️ 📣">
+  <h1>🗳️ Political self</h1>
+  <p>The political self is how we understand our role in society: government, citizenship, rights, responsibilities and community participation. Responsible citizens stay informed, respect different opinions, follow laws and help their community.</p>
+  <p>Politics is how people decide on the rules they live under. As Filipino citizens we have rights and duties, and public decisions shape our lives and identity.</p>
+  <ul class="grid">
+    <li><span class="ico">🪪</span><b>Citizenship.</b> It mainly comes from having a Filipino parent, or through naturalization (1987 Constitution, Article IV).</li>
+    <li><span class="ico">🗳️</span><b>Participation.</b> Voting, volunteering, peaceful assembly and joining school or barangay activities.</li>
+    <li><span class="ico">🤝</span><b>Filipino values.</b> Bayanihan and hospitality help communities; crab mentality and ningas cogon hold them back.</li>
+    <li><span class="ico">🔎</span><b>Awareness.</b> Check sources before sharing political claims.</li>
+  </ul>
+  <p class="pro"><b>For a future IT pro:</b> IT workers can build accessible public services, protect data and help stop false information.</p>
+  <h3>Quick poll: which could you do this month?</h3>
+  <div class="box ">
+    <p><button onclick="vote('p1')">Volunteer</button> <span id="p1">0</span> votes</p>
+    <p><button onclick="vote('p2')">Join a school or barangay activity</button> <span id="p2">0</span> votes</p>
+    <p><button onclick="vote('p3')">Fact-check before sharing</button> <span id="p3">0</span> votes</p>
+  </div>
+  <h3>Citizenship quiz</h3>
+  <div class="box">
+    <p><b>Which can make someone a Filipino citizen?</b></p>
+    <label><input type="radio" name="civic1"> Having a Filipino parent <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="civic1"> Visiting often <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="civic1"> Speaking Filipino <span class="wrong">✗ Try again</span></label>
+    <p><b>Minimum age to vote in national elections?</b></p>
+    <label><input type="radio" name="civic2"> 16 <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="civic2"> 18 <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="civic2"> 21 <span class="wrong">✗ Try again</span></label>
+    <p><b>What should you do before sharing political news online?</b></p>
+    <label><input type="radio" name="civic3"> Share it immediately <span class="wrong">✗ Try again</span></label>
+    <label><input type="radio" name="civic3"> Check that the source is reliable <span class="right">✓ Correct</span></label>
+    <label><input type="radio" name="civic3"> Believe everything you read <span class="wrong">✗ Try again</span></label>
+  </div>
+  <h3>Real-life examples</h3>
+  <ul>
+    <li>Joining a community clean-up.</li>
+    <li>Following community rules.</li>
+    <li>Learning about important national issues.</li>
+    <li>Respecting other people’s political opinions.</li>
+    <li>Sharing only verified information.</li>
+  </ul>
+  <h3>Reflection</h3>
+  <p class="reflection">I learned that being a good citizen is not only following rules. It also means being aware, respecting others and contributing to positive change.</p>
+  <p class="takeaway">Key takeaway: Be informed, responsible and active in your community.</p>
+
+
+  <!-- PREVIOUS AND NEXT -->
+  <div class="pager">
+    <a class="btn" href="spiritual.html">← Previous: 🧘 Spiritual Self</a>
+    <a class="btn" href="digital.html">Next: 📱 Digital Self →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p><marquee>© 2026 BSIT 1C Eastern Visayas State University (EVSU)</marquee></p>
+<a href="index.html">Home</a> 
+<a href="about.html">About us</a> 
+<a href="references.html">References</a>
+</footer>
+
+<a class="btn totop" href="#top">↑ Top</a>
+<script src="js/script.js"></script>
+</body>
+</html>
